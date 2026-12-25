@@ -1,0 +1,53 @@
+.reference-variation { margin: 3rem 0; }
+.reference-variation .rv-help { color: #58666b; font-size: 0.96rem; }
+.reference-variation .rv-speaker { margin: 2rem 0; }
+.reference-variation .rv-group-nav { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0; }
+.reference-variation .rv-group-nav a {
+  border: 1px solid #cbded3; border-radius: 5px; padding: 0.45rem 0.8rem;
+  color: #157878; text-decoration: none;
+}
+.reference-variation .rv-group-nav a:hover { background: #edf7f0; }
+.reference-variation .rv-speaker { scroll-margin-top: 1.5rem; }
+.reference-variation .rv-target {
+  border: 1px solid #dce8e1; border-radius: 8px;
+  margin: 1rem 0; padding: 0.85rem 1rem;
+}
+.reference-variation .rv-target > summary {
+  cursor: pointer; color: #157878; font-weight: 600;
+}
+.reference-variation .rv-target > summary:focus-visible,
+.reference-variation .rv-table-wrap:focus-visible {
+  outline: 2px solid #157878; outline-offset: 4px;
+}
+.reference-variation .rv-target-text {
+  padding: 0.8rem 1rem; background: #f4f8f6; border-radius: 5px;
+}
+.reference-variation .rv-table-wrap { overflow-x: auto; }
+.reference-variation .rv-table {
+  display: table; width: 100%; min-width: 1130px;
+  border-collapse: collapse; font-size: 0.9rem;
+}
+.reference-variation .rv-table caption {
+  text-align: left; padding: 0.25rem 0 0.8rem; color: #606c71;
+}
+.reference-variation .rv-table th,
+.reference-variation .rv-table td {
+  padding: 0.7rem 0.45rem; text-align: center; vertical-align: middle;
+}
+.reference-variation .rv-table thead th { background: #f3f6f5; white-space: nowrap; }
+.reference-variation .rv-table .rv-proposed { background: #edf7f0; }
+.reference-variation .rv-table audio { width: 165px; max-width: none; height: 36px; }
+.reference-variation .rv-ref-emotion { display: block; margin-bottom: 0.35rem; }
+.reference-variation .rv-transcript {
+  max-width: 200px; text-align: left; font-size: 0.78rem; font-weight: normal;
+}
+.reference-variation .rv-transcript summary { cursor: pointer; color: #157878; }
+.reference-variation .rv-transcript p { margin: 0.4rem 0; }
+@media (max-width: 42em) {
+  .reference-variation .rv-target { padding: 0.7rem 0.5rem; }
+}
+
+#ablation-samples .rv-table { min-width: 940px; }
+#zero-shot, #ablation-samples { margin-top: 1.5rem; }
+#zero-shot .rv-target h4,
+#ablation-samples .rv-target h3 { margin: 0; color: #157878; font-weight: 600; }

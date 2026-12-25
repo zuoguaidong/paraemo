@@ -1,0 +1,30 @@
+.intensity-demo { margin: 3rem 0; }
+.intensity-demo .ei-help { color: #58666b; font-size: 0.96rem; }
+.intensity-demo .ei-reference {
+  border: 1px solid #dce8e1; border-radius: 8px; padding: 1rem 1.2rem;
+  background: #f4f8f6; margin: 1.25rem 0;
+}
+.intensity-demo .ei-reference h4 { margin-top: 0; }
+.intensity-demo .ei-reference audio { width: 100%; max-width: 420px; }
+.intensity-demo details > summary { cursor: pointer; color: #157878; }
+.intensity-demo .ei-nav { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0; }
+.intensity-demo .ei-nav a {
+  border: 1px solid #cbded3; border-radius: 5px; padding: 0.45rem 0.8rem;
+  color: #157878; text-decoration: none;
+}
+.intensity-demo .ei-nav a:hover { background: #edf7f0; }
+.intensity-demo .ei-group { scroll-margin-top: 1.5rem; margin: 2rem 0; }
+.intensity-demo .ei-table-wrap { overflow-x: auto; }
+.intensity-demo .ei-table-wrap:focus-visible { outline: 2px solid #157878; outline-offset: 4px; }
+.intensity-demo .ei-table {
+  display: table; width: 100%; min-width: 1160px;
+  border-collapse: collapse; font-size: 0.9rem;
+}
+.intensity-demo .ei-table caption { text-align: left; padding-bottom: 0.8rem; color: #606c71; }
+.intensity-demo .ei-table th,
+.intensity-demo .ei-table td { text-align: center; vertical-align: middle; padding: 0.8rem 0.45rem; }
+.intensity-demo .ei-table thead th { background: #f3f6f5; white-space: nowrap; }
+.intensity-demo .ei-table .ei-proposed { background: #edf7f0; }
+.intensity-demo .ei-table .ei-text { min-width: 260px; max-width: 320px; text-align: left; font-weight: normal; }
+.intensity-demo .ei-level { font-weight: 700; color: #157878; }
+.intensity-demo .ei-table audio { width: 165px; max-width: none; height: 36px; }

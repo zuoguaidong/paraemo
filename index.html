@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="en-US"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-   
+
 <title>ParaEmo: Phase-Switched Parameter Generation for Zero-Shot TTS with Text-Driven Emotional Expressiveness</title>
 <meta property="og:title" content="ParaEmo: Phase-Switched Parameter Generation for Zero-Shot TTS with Text-Driven Emotional Expressiveness">
-<!-- End Jekyll SEO tag -->
+
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#157878">
     <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./reference-variation.css">
+    <link rel="stylesheet" href="./emotion-intensity.css">
   </head>
-  <body data-new-gr-c-s-check-loaded="14.1023.0" data-gr-ext-installed="">
+  <body>
     <section class="page-header">
-    <!-- <h1 class="project-name"></h1>
-    <h2 class="project-tagline"></h2> -->
-      
-      
+
+
+
     </section>
 
     <section class="main-content">
       <h1 id=""><center> ParaEmo: Phase-Switched Parameter Generation for Zero-Shot TTS with Text-Driven Emotional Expressiveness</center></h1>
-      <!-- <h1 id=""><center> Evaluation </center></h1> -->
-      
+
+
 
 <center><p style="font-size: 1.2rem; font-weight: bold; color: #159957; margin-top: 0.5rem;">Accepted by SLT 2026</p></center>
 
@@ -56,176 +57,595 @@
 </div>
 
 
-<a name="2"><h2>Comparison Experiments</h2></a>
-<p>
-  Our work focuses on enhancing the text-driven emotional expressiveness.  <br>
-  Thus, we conduct comparative experiments of zero-shot TTS. <br>
-  (1) CosyVoice2 <br>
-  (2) CosyVoice3 <br>
-  (3) EmoVoice <br>
-  (4) Index-TTS2 <br>
-</p>
+<h2 id="2">Comparison Experiments</h2>
+<p>We compare ParaEmo with four baseline systems: <strong>CosyVoice2</strong>, <strong>CosyVoice3</strong>, <strong>EmoVoice</strong>, and <strong>Index-TTS2</strong>.</p>
 
+<section id="zero-shot" class="reference-variation">
+  <h3>Text-Driven Emotional Expressiveness in Zero-Shot TTS</h3>
+  <p>We evaluate the ability of ParaEmo to synthesize emotionally expressive speech from text in a zero-shot setting. The following examples cover diverse speakers and emotions.</p>
 
-<h3>Sample 1</h3>
-<p>Text: Your room smells like a wet dog! How can you stand it? </b></p>
-<table>
-  <thead>
-    <tr>
-      <th style="text-align: center"><strong>Groundtruth</strong></th>
-      <th style="text-align: center"><strong>Proposed</strong></th>
-      <th style="text-align: center"><strong>CosyVoice2</strong></th>
-      <th style="text-align: center"><strong>CosyVoice3</strong></th>
-      <th style="text-align: center"><strong>EmoVoice</strong></th>
-      <th style="text-align: center"><strong>Index-TTS2</strong></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="text-align: left"><audio src="sample/true/disgusted.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/disgusted/paraemo.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/disgusted/cosyvoice2.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/disgusted/cosyvoice3.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/disgusted/emovoice.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/disgusted/index-tts2.wav" controls="" preload=""></audio></td>
-  </tbody>
-</table>
-<br>
-<br>
+  <div class="rv-target">
+    <h4>Sample 1 — Disgust</h4>
+    <p class="rv-target-text"><strong>Target text:</strong> Your room smells like a wet dog! How can you stand it?</p>
+    <div class="rv-table-wrap" tabindex="0" role="region" aria-label="Sample 1 — Disgust">
+      <table class="rv-table">
+        <thead><tr>
+          <th scope="col">Ground Truth</th>
+          <th scope="col" class="rv-proposed">Proposed (ParaEmo)</th>
+          <th scope="col">CosyVoice2</th>
+          <th scope="col">CosyVoice3</th>
+          <th scope="col">EmoVoice</th>
+          <th scope="col">Index-TTS2</th>
+        </tr></thead>
+        <tbody><tr>
+          <td><audio controls preload="none" aria-label="Sample 1 — Disgust, Ground Truth" src="sample/zero_shot/ground_truth/disgusted.wav"></audio></td>
+          <td class="rv-proposed"><audio controls preload="none" aria-label="Sample 1 — Disgust, Proposed (ParaEmo)" src="sample/zero_shot/paraemo/disgusted.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 1 — Disgust, CosyVoice2" src="sample/zero_shot/cosyvoice2/disgusted.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 1 — Disgust, CosyVoice3" src="sample/zero_shot/cosyvoice3/disgusted.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 1 — Disgust, EmoVoice" src="sample/zero_shot/emovoice/disgusted.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 1 — Disgust, Index-TTS2" src="sample/zero_shot/index-tts2/disgusted.wav"></audio></td>
+        </tr></tbody>
+      </table>
+    </div>
+  </div>
 
+  <div class="rv-target">
+    <h4>Sample 2 — Fear</h4>
+    <p class="rv-target-text"><strong>Target text:</strong> Dark shadows flickered, making ordinary objects hideous</p>
+    <div class="rv-table-wrap" tabindex="0" role="region" aria-label="Sample 2 — Fear">
+      <table class="rv-table">
+        <thead><tr>
+          <th scope="col">Ground Truth</th>
+          <th scope="col" class="rv-proposed">Proposed (ParaEmo)</th>
+          <th scope="col">CosyVoice2</th>
+          <th scope="col">CosyVoice3</th>
+          <th scope="col">EmoVoice</th>
+          <th scope="col">Index-TTS2</th>
+        </tr></thead>
+        <tbody><tr>
+          <td><audio controls preload="none" aria-label="Sample 2 — Fear, Ground Truth" src="sample/zero_shot/ground_truth/fearful.wav"></audio></td>
+          <td class="rv-proposed"><audio controls preload="none" aria-label="Sample 2 — Fear, Proposed (ParaEmo)" src="sample/zero_shot/paraemo/fearful.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 2 — Fear, CosyVoice2" src="sample/zero_shot/cosyvoice2/fearful.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 2 — Fear, CosyVoice3" src="sample/zero_shot/cosyvoice3/fearful.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 2 — Fear, EmoVoice" src="sample/zero_shot/emovoice/fearful.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 2 — Fear, Index-TTS2" src="sample/zero_shot/index-tts2/fearful.wav"></audio></td>
+        </tr></tbody>
+      </table>
+    </div>
+  </div>
 
-<h3>Sample 2</h3>
-<p>Text: Dark shadows flickered, making ordinary objects hideous </b></p>
-<table>
-  <thead>
-    <tr>
-      <th style="text-align: center"><strong>Groundtruth</strong></th>
-      <th style="text-align: center"><strong>Proposed</strong></th>
-      <th style="text-align: center"><strong>CosyVoice2</strong></th>
-      <th style="text-align: center"><strong>CosyVoice3</strong></th>
-      <th style="text-align: center"><strong>EmoVoice</strong></th>
-      <th style="text-align: center"><strong>Index-TTS2</strong></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="text-align: left"><audio src="sample/true/fearful.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/fearful/paraemo.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/fearful/cosyvoice2.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/fearful/cosyvoice3.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/fearful/emovoice.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/fearful/index-tts2.wav" controls="" preload=""></audio></td>
-  </tbody>
-</table>
-<br>
-<br>
+  <div class="rv-target">
+    <h4>Sample 3 — Sadness</h4>
+    <p class="rv-target-text"><strong>Target text:</strong> He was looking very bad-quite ghastly.</p>
+    <div class="rv-table-wrap" tabindex="0" role="region" aria-label="Sample 3 — Sadness">
+      <table class="rv-table">
+        <thead><tr>
+          <th scope="col">Ground Truth</th>
+          <th scope="col" class="rv-proposed">Proposed (ParaEmo)</th>
+          <th scope="col">CosyVoice2</th>
+          <th scope="col">CosyVoice3</th>
+          <th scope="col">EmoVoice</th>
+          <th scope="col">Index-TTS2</th>
+        </tr></thead>
+        <tbody><tr>
+          <td><audio controls preload="none" aria-label="Sample 3 — Sadness, Ground Truth" src="sample/zero_shot/ground_truth/sad.wav"></audio></td>
+          <td class="rv-proposed"><audio controls preload="none" aria-label="Sample 3 — Sadness, Proposed (ParaEmo)" src="sample/zero_shot/paraemo/sad.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 3 — Sadness, CosyVoice2" src="sample/zero_shot/cosyvoice2/sad.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 3 — Sadness, CosyVoice3" src="sample/zero_shot/cosyvoice3/sad.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 3 — Sadness, EmoVoice" src="sample/zero_shot/emovoice/sad.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 3 — Sadness, Index-TTS2" src="sample/zero_shot/index-tts2/sad.wav"></audio></td>
+        </tr></tbody>
+      </table>
+    </div>
+  </div>
 
+  <div class="rv-target">
+    <h4>Sample 4 — Surprise</h4>
+    <p class="rv-target-text"><strong>Target text:</strong> Wait, you're telling me the keys were in your pocket the whole time!</p>
+    <div class="rv-table-wrap" tabindex="0" role="region" aria-label="Sample 4 — Surprise">
+      <table class="rv-table">
+        <thead><tr>
+          <th scope="col">Ground Truth</th>
+          <th scope="col" class="rv-proposed">Proposed (ParaEmo)</th>
+          <th scope="col">CosyVoice2</th>
+          <th scope="col">CosyVoice3</th>
+          <th scope="col">EmoVoice</th>
+          <th scope="col">Index-TTS2</th>
+        </tr></thead>
+        <tbody><tr>
+          <td><audio controls preload="none" aria-label="Sample 4 — Surprise, Ground Truth" src="sample/zero_shot/ground_truth/surprised.wav"></audio></td>
+          <td class="rv-proposed"><audio controls preload="none" aria-label="Sample 4 — Surprise, Proposed (ParaEmo)" src="sample/zero_shot/paraemo/surprised.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 4 — Surprise, CosyVoice2" src="sample/zero_shot/cosyvoice2/surprised.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 4 — Surprise, CosyVoice3" src="sample/zero_shot/cosyvoice3/surprised.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 4 — Surprise, EmoVoice" src="sample/zero_shot/emovoice/surprised.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 4 — Surprise, Index-TTS2" src="sample/zero_shot/index-tts2/surprised.wav"></audio></td>
+        </tr></tbody>
+      </table>
+    </div>
+  </div>
 
+  <div class="rv-target">
+    <h4>Sample 5 — Anger</h4>
+    <p class="rv-target-text"><strong>Target text:</strong> Really, Radie, you're quite mistaken</p>
+    <div class="rv-table-wrap" tabindex="0" role="region" aria-label="Sample 5 — Anger">
+      <table class="rv-table">
+        <thead><tr>
+          <th scope="col">Ground Truth</th>
+          <th scope="col" class="rv-proposed">Proposed (ParaEmo)</th>
+          <th scope="col">CosyVoice2</th>
+          <th scope="col">CosyVoice3</th>
+          <th scope="col">EmoVoice</th>
+          <th scope="col">Index-TTS2</th>
+        </tr></thead>
+        <tbody><tr>
+          <td><audio controls preload="none" aria-label="Sample 5 — Anger, Ground Truth" src="sample/zero_shot/ground_truth/angry.wav"></audio></td>
+          <td class="rv-proposed"><audio controls preload="none" aria-label="Sample 5 — Anger, Proposed (ParaEmo)" src="sample/zero_shot/paraemo/angry.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 5 — Anger, CosyVoice2" src="sample/zero_shot/cosyvoice2/angry.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 5 — Anger, CosyVoice3" src="sample/zero_shot/cosyvoice3/angry.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 5 — Anger, EmoVoice" src="sample/zero_shot/emovoice/angry.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 5 — Anger, Index-TTS2" src="sample/zero_shot/index-tts2/angry.wav"></audio></td>
+        </tr></tbody>
+      </table>
+    </div>
+  </div>
 
-<h3>Sample 3</h3>
-<p>Text: He was looking very bad-quite ghastly. </b></p>
-<table>
-  <thead>
-    <tr>
-      <th style="text-align: center"><strong>Groundtruth</strong></th>
-      <th style="text-align: center"><strong>Proposed</strong></th>
-      <th style="text-align: center"><strong>CosyVoice2</strong></th>
-      <th style="text-align: center"><strong>CosyVoice3</strong></th>
-      <th style="text-align: center"><strong>EmoVoice</strong></th>
-      <th style="text-align: center"><strong>Index-TTS2</strong></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="text-align: left"><audio src="sample/true/sad.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/sad/paraemo.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/sad/cosyvoice2.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/sad/cosyvoice3.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/sad/emovoice.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/sad/index-tts2.wav" controls="" preload=""></audio></td>
-  </tbody>
-</table>
-<br>
-<br>
+  <div class="rv-target">
+    <h4>Sample 6 — Happy</h4>
+    <p class="rv-target-text"><strong>Target text:</strong> You did it! The painting is breathtaking, capturing sunlight on waves perfectly.</p>
+    <div class="rv-table-wrap" tabindex="0" role="region" aria-label="Sample 6 — Happy">
+      <table class="rv-table">
+        <thead><tr>
+          <th scope="col">Ground Truth</th>
+          <th scope="col" class="rv-proposed">Proposed (ParaEmo)</th>
+          <th scope="col">CosyVoice2</th>
+          <th scope="col">CosyVoice3</th>
+          <th scope="col">EmoVoice</th>
+          <th scope="col">Index-TTS2</th>
+        </tr></thead>
+        <tbody><tr>
+          <td><audio controls preload="none" aria-label="Sample 6 — Happy, Ground Truth" src="sample/zero_shot/ground_truth/happy.wav"></audio></td>
+          <td class="rv-proposed"><audio controls preload="none" aria-label="Sample 6 — Happy, Proposed (ParaEmo)" src="sample/zero_shot/paraemo/happy.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 6 — Happy, CosyVoice2" src="sample/zero_shot/cosyvoice2/happy.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 6 — Happy, CosyVoice3" src="sample/zero_shot/cosyvoice3/happy.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 6 — Happy, EmoVoice" src="sample/zero_shot/emovoice/happy.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 6 — Happy, Index-TTS2" src="sample/zero_shot/index-tts2/happy.wav"></audio></td>
+        </tr></tbody>
+      </table>
+    </div>
+  </div>
+</section>
 
-<h3>Sample 4</h3>
-<p>Text: Wait, you're telling me the keys were in your pocket the whole time! </b></p>
-<table>
-  <thead>
-    <tr>
-      <th style="text-align: center"><strong>Groundtruth</strong></th>
-      <th style="text-align: center"><strong>Proposed</strong></th>
-      <th style="text-align: center"><strong>CosyVoice2</strong></th>
-      <th style="text-align: center"><strong>CosyVoice3</strong></th>
-      <th style="text-align: center"><strong>EmoVoice</strong></th>
-      <th style="text-align: center"><strong>Index-TTS2</strong></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="text-align: left"><audio src="sample/true/surprised.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/surprised/paraemo.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/surprised/cosyvoice2.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/surprised/cosyvoice3.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/surprised/emovoice.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/surprised/index-tts2.wav" controls="" preload=""></audio></td>
-  </tbody>
-</table>
-<br>
-<br>
-
-
-<h3>Sample 5</h3>
-<p>Text: Really, Radie, you're quite mistaken </b></p>
-<table>
-  <thead>
-    <tr>
-      <th style="text-align: center"><strong>Groundtruth</strong></th>
-      <th style="text-align: center"><strong>Proposed</strong></th>
-      <th style="text-align: center"><strong>CosyVoice2</strong></th>
-      <th style="text-align: center"><strong>CosyVoice3</strong></th>
-      <th style="text-align: center"><strong>EmoVoice</strong></th>
-      <th style="text-align: center"><strong>Index-TTS2</strong></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="text-align: left"><audio src="sample/true/angry.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/angry/paraemo.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/angry/cosyvoice2.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/angry/cosyvoice3.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/angry/emovoice.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/angry/index-tts2.wav" controls="" preload=""></audio></td>
-  </tbody>
-</table>
-<br>
-<br>
-
-<h3>Sample 6</h3>
-<p>Text: You did it! The painting is breathtaking, capturing sunlight on waves perfectly. </b></p>
-<table>
-  <thead>
-    <tr>
-      <th style="text-align: center"><strong>Groundtruth</strong></th>
-      <th style="text-align: center"><strong>Proposed</strong></th>
-      <th style="text-align: center"><strong>CosyVoice2</strong></th>
-      <th style="text-align: center"><strong>CosyVoice3</strong></th>
-      <th style="text-align: center"><strong>EmoVoice</strong></th>
-      <th style="text-align: center"><strong>Index-TTS2</strong></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="text-align: left"><audio src="sample/true/happy.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/happy/paraemo.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/happy/cosyvoice2.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/happy/cosyvoice3.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/happy/emovoice.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/happy/index-tts2.wav" controls="" preload=""></audio></td>
-  </tbody>
-</table>
-<br>
-<br>
+<!-- BEGIN REFERENCE EMOTION VARIATION -->
+<section id="reference-emotions" class="reference-variation">
+<h3>Text-Driven Emotion across Reference Emotions</h3>
+<p>We investigate whether the synthesized emotion follows the target text despite variations in the emotional content of the reference speech.</p>
+<h4>Experimental Setup</h4>
+<ul>
+  <li><strong>Speakers:</strong> Two speakers, one from EmoVoice-DB and one from LibriTTS.</li>
+  <li><strong>Reference Speech:</strong> Seven reference utterances per speaker, each expressing a different emotion.</li>
+  <li><strong>Target Texts:</strong> Two texts shared by both speakers, one expressing sadness and the other happiness.</li>
+</ul>
+<p>We pair each target text with all seven reference utterances from each speaker, yielding 28 combinations. With the speaker and target text fixed, we test whether each system preserves the target emotion as the reference emotion changes. With the same reference utterance, we test whether each system adapts its emotional expression when the target text changes.</p>
+<nav class="rv-group-nav" aria-label="Reference experiment speakers"><a href="#reference-emovoice">EmoVoice-DB</a><a href="#reference-libritts">LibriTTS</a></nav>
+<div class="rv-speaker" id="reference-emovoice">
+<h4>EmoVoice-DB</h4>
+<details class="rv-target">
+<summary>Target emotion: Sad</summary>
+<p class="rv-target-text"><strong>Target text:</strong> I&#x27;m so sad without you. I can&#x27;t bear the thought of never hearing your voice again.</p>
+<div class="rv-table-wrap" tabindex="0" role="region" aria-label="EmoVoice-DB; target Sad; audio comparison">
+<table class="rv-table">
+<thead><tr><th scope="col">Reference emotion &amp; audio</th>
+<th scope="col" class="rv-proposed">Proposed (ParaEmo)</th>
+<th scope="col">CosyVoice2</th>
+<th scope="col">CosyVoice3</th>
+<th scope="col">EmoVoice</th>
+<th scope="col">Index-TTS2</th>
+</tr></thead><tbody>
+<tr><th scope="row"><span class="rv-ref-emotion">Neutral</span>
+<audio controls preload="none" aria-label="EmoVoice-DB, Neutral reference" src="sample/reference_variation/references/emovoice/neutral.wav?v=9a389fdbdbc6">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>He neatly folded the newspaper, its crisp pages brushing together softly.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); EmoVoice-DB; target Sad; reference Neutral" src="sample/reference_variation/paraemo/emovoice/sad_strong/neutral.wav?v=c9f0c970caba">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; EmoVoice-DB; target Sad; reference Neutral" src="sample/reference_variation/cosyvoice2/emovoice/sad_strong/neutral.wav?v=2bdb5926af75">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; EmoVoice-DB; target Sad; reference Neutral" src="sample/reference_variation/cosyvoice3/emovoice/sad_strong/neutral.wav?v=2a12bd13db82">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; EmoVoice-DB; target Sad; reference Neutral" src="sample/reference_variation/emovoice/emovoice/sad_strong/neutral.wav?v=cc8bca6c2cd1">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; EmoVoice-DB; target Sad; reference Neutral" src="sample/reference_variation/index-tts2/emovoice/sad_strong/neutral.wav?v=bd95f5784cfd">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Happy</span>
+<audio controls preload="none" aria-label="EmoVoice-DB, Happy reference" src="sample/reference_variation/references/emovoice/happy.wav?v=d7e2c0e3650d">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>Her eyes SPARKLED like the first morning frost kissed by soft sunlight.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); EmoVoice-DB; target Sad; reference Happy" src="sample/reference_variation/paraemo/emovoice/sad_strong/happy.wav?v=7124693bf857">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; EmoVoice-DB; target Sad; reference Happy" src="sample/reference_variation/cosyvoice2/emovoice/sad_strong/happy.wav?v=8b93b704bb7f">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; EmoVoice-DB; target Sad; reference Happy" src="sample/reference_variation/cosyvoice3/emovoice/sad_strong/happy.wav?v=40e12e3da56a">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; EmoVoice-DB; target Sad; reference Happy" src="sample/reference_variation/emovoice/emovoice/sad_strong/happy.wav?v=925cc2269c75">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; EmoVoice-DB; target Sad; reference Happy" src="sample/reference_variation/index-tts2/emovoice/sad_strong/happy.wav?v=ea331ea24ecc">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Sad</span>
+<audio controls preload="none" aria-label="EmoVoice-DB, Sad reference" src="sample/reference_variation/references/emovoice/sad.wav?v=c108df942381">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>She said nothing, yet the unsaid screamed into the lingering night.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); EmoVoice-DB; target Sad; reference Sad" src="sample/reference_variation/paraemo/emovoice/sad_strong/sad.wav?v=33eaa0d93290">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; EmoVoice-DB; target Sad; reference Sad" src="sample/reference_variation/cosyvoice2/emovoice/sad_strong/sad.wav?v=1f9a1a6ddb03">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; EmoVoice-DB; target Sad; reference Sad" src="sample/reference_variation/cosyvoice3/emovoice/sad_strong/sad.wav?v=5c1b3ca6e976">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; EmoVoice-DB; target Sad; reference Sad" src="sample/reference_variation/emovoice/emovoice/sad_strong/sad.wav?v=0f904dbed4a0">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; EmoVoice-DB; target Sad; reference Sad" src="sample/reference_variation/index-tts2/emovoice/sad_strong/sad.wav?v=b60829690d9a">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Anger</span>
+<audio controls preload="none" aria-label="EmoVoice-DB, Anger reference" src="sample/reference_variation/references/emovoice/angry.wav?v=40c0fc5e0e3d">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>Yet again, you managed to UNDERMINE everything we&#x27;ve built!</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); EmoVoice-DB; target Sad; reference Anger" src="sample/reference_variation/paraemo/emovoice/sad_strong/angry.wav?v=ac3510a9fa4f">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; EmoVoice-DB; target Sad; reference Anger" src="sample/reference_variation/cosyvoice2/emovoice/sad_strong/angry.wav?v=7f6396b40a50">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; EmoVoice-DB; target Sad; reference Anger" src="sample/reference_variation/cosyvoice3/emovoice/sad_strong/angry.wav?v=eb8be8d85b3d">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; EmoVoice-DB; target Sad; reference Anger" src="sample/reference_variation/emovoice/emovoice/sad_strong/angry.wav?v=646df005976c">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; EmoVoice-DB; target Sad; reference Anger" src="sample/reference_variation/index-tts2/emovoice/sad_strong/angry.wav?v=be9e50be03b0">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Fear</span>
+<audio controls preload="none" aria-label="EmoVoice-DB, Fear reference" src="sample/reference_variation/references/emovoice/fearful.wav?v=10b0ec736815">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>Whispers echoed through the empty house, sending chills down my spine.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); EmoVoice-DB; target Sad; reference Fear" src="sample/reference_variation/paraemo/emovoice/sad_strong/fearful.wav?v=5ca0a816a8dd">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; EmoVoice-DB; target Sad; reference Fear" src="sample/reference_variation/cosyvoice2/emovoice/sad_strong/fearful.wav?v=280fffee658b">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; EmoVoice-DB; target Sad; reference Fear" src="sample/reference_variation/cosyvoice3/emovoice/sad_strong/fearful.wav?v=2030686132cb">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; EmoVoice-DB; target Sad; reference Fear" src="sample/reference_variation/emovoice/emovoice/sad_strong/fearful.wav?v=33a0d425d210">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; EmoVoice-DB; target Sad; reference Fear" src="sample/reference_variation/index-tts2/emovoice/sad_strong/fearful.wav?v=550d973c6409">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Disgust</span>
+<audio controls preload="none" aria-label="EmoVoice-DB, Disgust reference" src="sample/reference_variation/references/emovoice/disgusted.wav?v=e5a642b481a9">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>I can&#x27;t believe how gross this whole place is.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); EmoVoice-DB; target Sad; reference Disgust" src="sample/reference_variation/paraemo/emovoice/sad_strong/disgusted.wav?v=1426d3d1205b">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; EmoVoice-DB; target Sad; reference Disgust" src="sample/reference_variation/cosyvoice2/emovoice/sad_strong/disgusted.wav?v=06951f19b3b3">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; EmoVoice-DB; target Sad; reference Disgust" src="sample/reference_variation/cosyvoice3/emovoice/sad_strong/disgusted.wav?v=035a9047dffe">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; EmoVoice-DB; target Sad; reference Disgust" src="sample/reference_variation/emovoice/emovoice/sad_strong/disgusted.wav?v=f98011178dd2">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; EmoVoice-DB; target Sad; reference Disgust" src="sample/reference_variation/index-tts2/emovoice/sad_strong/disgusted.wav?v=105613436d95">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Surprise</span>
+<audio controls preload="none" aria-label="EmoVoice-DB, Surprise reference" src="sample/reference_variation/references/emovoice/surprised.wav?v=0c79f8e1a8ae">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>You BOUGHT a car without telling me first? That&#x27;s... a bit unexpected.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); EmoVoice-DB; target Sad; reference Surprise" src="sample/reference_variation/paraemo/emovoice/sad_strong/surprised.wav?v=0b3ee7444c48">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; EmoVoice-DB; target Sad; reference Surprise" src="sample/reference_variation/cosyvoice2/emovoice/sad_strong/surprised.wav?v=e5dc19baa9bf">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; EmoVoice-DB; target Sad; reference Surprise" src="sample/reference_variation/cosyvoice3/emovoice/sad_strong/surprised.wav?v=6a7f7f46afea">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; EmoVoice-DB; target Sad; reference Surprise" src="sample/reference_variation/emovoice/emovoice/sad_strong/surprised.wav?v=1b6ccf329c86">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; EmoVoice-DB; target Sad; reference Surprise" src="sample/reference_variation/index-tts2/emovoice/sad_strong/surprised.wav?v=167a092615db">Your browser does not support audio playback.</audio></td>
+</tr>
+</tbody></table></div></details>
+<details class="rv-target">
+<summary>Target emotion: Happy</summary>
+<p class="rv-target-text"><strong>Target text:</strong> This is the happiest day of my life! I could jump for joy!</p>
+<div class="rv-table-wrap" tabindex="0" role="region" aria-label="EmoVoice-DB; target Happy; audio comparison">
+<table class="rv-table">
+<thead><tr><th scope="col">Reference emotion &amp; audio</th>
+<th scope="col" class="rv-proposed">Proposed (ParaEmo)</th>
+<th scope="col">CosyVoice2</th>
+<th scope="col">CosyVoice3</th>
+<th scope="col">EmoVoice</th>
+<th scope="col">Index-TTS2</th>
+</tr></thead><tbody>
+<tr><th scope="row"><span class="rv-ref-emotion">Neutral</span>
+<audio controls preload="none" aria-label="EmoVoice-DB, Neutral reference" src="sample/reference_variation/references/emovoice/neutral.wav?v=9a389fdbdbc6">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>He neatly folded the newspaper, its crisp pages brushing together softly.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); EmoVoice-DB; target Happy; reference Neutral" src="sample/reference_variation/paraemo/emovoice/happy_strong/neutral.wav?v=6de71fa719a0">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; EmoVoice-DB; target Happy; reference Neutral" src="sample/reference_variation/cosyvoice2/emovoice/happy_strong/neutral.wav?v=a7b77d0d3450">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; EmoVoice-DB; target Happy; reference Neutral" src="sample/reference_variation/cosyvoice3/emovoice/happy_strong/neutral.wav?v=18fbbee5ece0">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; EmoVoice-DB; target Happy; reference Neutral" src="sample/reference_variation/emovoice/emovoice/happy_strong/neutral.wav?v=bb701e49a1ec">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; EmoVoice-DB; target Happy; reference Neutral" src="sample/reference_variation/index-tts2/emovoice/happy_strong/neutral.wav?v=2e65e1bfc666">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Happy</span>
+<audio controls preload="none" aria-label="EmoVoice-DB, Happy reference" src="sample/reference_variation/references/emovoice/happy.wav?v=d7e2c0e3650d">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>Her eyes SPARKLED like the first morning frost kissed by soft sunlight.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); EmoVoice-DB; target Happy; reference Happy" src="sample/reference_variation/paraemo/emovoice/happy_strong/happy.wav?v=38e0a8473d89">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; EmoVoice-DB; target Happy; reference Happy" src="sample/reference_variation/cosyvoice2/emovoice/happy_strong/happy.wav?v=21edcd02d137">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; EmoVoice-DB; target Happy; reference Happy" src="sample/reference_variation/cosyvoice3/emovoice/happy_strong/happy.wav?v=3c9338bc521e">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; EmoVoice-DB; target Happy; reference Happy" src="sample/reference_variation/emovoice/emovoice/happy_strong/happy.wav?v=130254e060c0">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; EmoVoice-DB; target Happy; reference Happy" src="sample/reference_variation/index-tts2/emovoice/happy_strong/happy.wav?v=b8c7ef0f6783">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Sad</span>
+<audio controls preload="none" aria-label="EmoVoice-DB, Sad reference" src="sample/reference_variation/references/emovoice/sad.wav?v=c108df942381">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>She said nothing, yet the unsaid screamed into the lingering night.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); EmoVoice-DB; target Happy; reference Sad" src="sample/reference_variation/paraemo/emovoice/happy_strong/sad.wav?v=ff9353fcd30a">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; EmoVoice-DB; target Happy; reference Sad" src="sample/reference_variation/cosyvoice2/emovoice/happy_strong/sad.wav?v=97e87a250f87">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; EmoVoice-DB; target Happy; reference Sad" src="sample/reference_variation/cosyvoice3/emovoice/happy_strong/sad.wav?v=b41512ad7716">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; EmoVoice-DB; target Happy; reference Sad" src="sample/reference_variation/emovoice/emovoice/happy_strong/sad.wav?v=e5eae94b6bca">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; EmoVoice-DB; target Happy; reference Sad" src="sample/reference_variation/index-tts2/emovoice/happy_strong/sad.wav?v=634a21d816f3">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Anger</span>
+<audio controls preload="none" aria-label="EmoVoice-DB, Anger reference" src="sample/reference_variation/references/emovoice/angry.wav?v=40c0fc5e0e3d">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>Yet again, you managed to UNDERMINE everything we&#x27;ve built!</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); EmoVoice-DB; target Happy; reference Anger" src="sample/reference_variation/paraemo/emovoice/happy_strong/angry.wav?v=bbe4c638eecc">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; EmoVoice-DB; target Happy; reference Anger" src="sample/reference_variation/cosyvoice2/emovoice/happy_strong/angry.wav?v=2ca1dd936e80">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; EmoVoice-DB; target Happy; reference Anger" src="sample/reference_variation/cosyvoice3/emovoice/happy_strong/angry.wav?v=567cbde7ba8d">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; EmoVoice-DB; target Happy; reference Anger" src="sample/reference_variation/emovoice/emovoice/happy_strong/angry.wav?v=9234b696d6db">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; EmoVoice-DB; target Happy; reference Anger" src="sample/reference_variation/index-tts2/emovoice/happy_strong/angry.wav?v=f12689d36c79">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Fear</span>
+<audio controls preload="none" aria-label="EmoVoice-DB, Fear reference" src="sample/reference_variation/references/emovoice/fearful.wav?v=10b0ec736815">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>Whispers echoed through the empty house, sending chills down my spine.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); EmoVoice-DB; target Happy; reference Fear" src="sample/reference_variation/paraemo/emovoice/happy_strong/fearful.wav?v=f6e0c8b2fa93">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; EmoVoice-DB; target Happy; reference Fear" src="sample/reference_variation/cosyvoice2/emovoice/happy_strong/fearful.wav?v=eb7ddad25966">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; EmoVoice-DB; target Happy; reference Fear" src="sample/reference_variation/cosyvoice3/emovoice/happy_strong/fearful.wav?v=248e5447bae3">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; EmoVoice-DB; target Happy; reference Fear" src="sample/reference_variation/emovoice/emovoice/happy_strong/fearful.wav?v=8a094bbb350e">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; EmoVoice-DB; target Happy; reference Fear" src="sample/reference_variation/index-tts2/emovoice/happy_strong/fearful.wav?v=dcdecdb1e132">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Disgust</span>
+<audio controls preload="none" aria-label="EmoVoice-DB, Disgust reference" src="sample/reference_variation/references/emovoice/disgusted.wav?v=e5a642b481a9">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>I can&#x27;t believe how gross this whole place is.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); EmoVoice-DB; target Happy; reference Disgust" src="sample/reference_variation/paraemo/emovoice/happy_strong/disgusted.wav?v=da29e4baefdf">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; EmoVoice-DB; target Happy; reference Disgust" src="sample/reference_variation/cosyvoice2/emovoice/happy_strong/disgusted.wav?v=6dd4d29db0db">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; EmoVoice-DB; target Happy; reference Disgust" src="sample/reference_variation/cosyvoice3/emovoice/happy_strong/disgusted.wav?v=0b8608c6a890">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; EmoVoice-DB; target Happy; reference Disgust" src="sample/reference_variation/emovoice/emovoice/happy_strong/disgusted.wav?v=0af9a60149d0">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; EmoVoice-DB; target Happy; reference Disgust" src="sample/reference_variation/index-tts2/emovoice/happy_strong/disgusted.wav?v=ab0733898d4d">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Surprise</span>
+<audio controls preload="none" aria-label="EmoVoice-DB, Surprise reference" src="sample/reference_variation/references/emovoice/surprised.wav?v=0c79f8e1a8ae">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>You BOUGHT a car without telling me first? That&#x27;s... a bit unexpected.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); EmoVoice-DB; target Happy; reference Surprise" src="sample/reference_variation/paraemo/emovoice/happy_strong/surprised.wav?v=0856669cbd66">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; EmoVoice-DB; target Happy; reference Surprise" src="sample/reference_variation/cosyvoice2/emovoice/happy_strong/surprised.wav?v=b4e4502c2ca0">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; EmoVoice-DB; target Happy; reference Surprise" src="sample/reference_variation/cosyvoice3/emovoice/happy_strong/surprised.wav?v=a15ab4a4b744">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; EmoVoice-DB; target Happy; reference Surprise" src="sample/reference_variation/emovoice/emovoice/happy_strong/surprised.wav?v=ef5a699da389">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; EmoVoice-DB; target Happy; reference Surprise" src="sample/reference_variation/index-tts2/emovoice/happy_strong/surprised.wav?v=a03f123510e2">Your browser does not support audio playback.</audio></td>
+</tr>
+</tbody></table></div></details>
+</div>
+<div class="rv-speaker" id="reference-libritts">
+<h4>LibriTTS</h4>
+<details class="rv-target">
+<summary>Target emotion: Sad</summary>
+<p class="rv-target-text"><strong>Target text:</strong> I&#x27;m so sad without you. I can&#x27;t bear the thought of never hearing your voice again.</p>
+<div class="rv-table-wrap" tabindex="0" role="region" aria-label="LibriTTS; target Sad; audio comparison">
+<table class="rv-table">
+<thead><tr><th scope="col">Reference emotion &amp; audio</th>
+<th scope="col" class="rv-proposed">Proposed (ParaEmo)</th>
+<th scope="col">CosyVoice2</th>
+<th scope="col">CosyVoice3</th>
+<th scope="col">EmoVoice</th>
+<th scope="col">Index-TTS2</th>
+</tr></thead><tbody>
+<tr><th scope="row"><span class="rv-ref-emotion">Neutral</span>
+<audio controls preload="none" aria-label="LibriTTS, Neutral reference" src="sample/reference_variation/references/libritts/neutral.wav?v=f04ab631aca5">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>Every house in town was full of our wounded and our dead lay everywhere.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); LibriTTS; target Sad; reference Neutral" src="sample/reference_variation/paraemo/libritts/sad_strong/neutral.wav?v=2e913f765a09">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; LibriTTS; target Sad; reference Neutral" src="sample/reference_variation/cosyvoice2/libritts/sad_strong/neutral.wav?v=4e950de3ebad">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; LibriTTS; target Sad; reference Neutral" src="sample/reference_variation/cosyvoice3/libritts/sad_strong/neutral.wav?v=ea0e6776453f">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; LibriTTS; target Sad; reference Neutral" src="sample/reference_variation/emovoice/libritts/sad_strong/neutral.wav?v=dff36e66c472">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; LibriTTS; target Sad; reference Neutral" src="sample/reference_variation/index-tts2/libritts/sad_strong/neutral.wav?v=23350de5d547">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Happy</span>
+<audio controls preload="none" aria-label="LibriTTS, Happy reference" src="sample/reference_variation/references/libritts/happy.wav?v=489aa3977259">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>All the night we lay there under the brightest moonlight I ever saw.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); LibriTTS; target Sad; reference Happy" src="sample/reference_variation/paraemo/libritts/sad_strong/happy.wav?v=fa3146ee7c5d">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; LibriTTS; target Sad; reference Happy" src="sample/reference_variation/cosyvoice2/libritts/sad_strong/happy.wav?v=7720818d899d">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; LibriTTS; target Sad; reference Happy" src="sample/reference_variation/cosyvoice3/libritts/sad_strong/happy.wav?v=9313804181a1">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; LibriTTS; target Sad; reference Happy" src="sample/reference_variation/emovoice/libritts/sad_strong/happy.wav?v=ee267fbf5872">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; LibriTTS; target Sad; reference Happy" src="sample/reference_variation/index-tts2/libritts/sad_strong/happy.wav?v=5e6166a11f36">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Sad</span>
+<audio controls preload="none" aria-label="LibriTTS, Sad reference" src="sample/reference_variation/references/libritts/sad.wav?v=6622eef175b0">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>&quot;Dear good God, help us now!&quot; she prayed.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); LibriTTS; target Sad; reference Sad" src="sample/reference_variation/paraemo/libritts/sad_strong/sad.wav?v=45f34774d538">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; LibriTTS; target Sad; reference Sad" src="sample/reference_variation/cosyvoice2/libritts/sad_strong/sad.wav?v=ea55b2617c56">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; LibriTTS; target Sad; reference Sad" src="sample/reference_variation/cosyvoice3/libritts/sad_strong/sad.wav?v=f371b1698fba">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; LibriTTS; target Sad; reference Sad" src="sample/reference_variation/emovoice/libritts/sad_strong/sad.wav?v=d65d139d402e">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; LibriTTS; target Sad; reference Sad" src="sample/reference_variation/index-tts2/libritts/sad_strong/sad.wav?v=694298a15e40">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Anger</span>
+<audio controls preload="none" aria-label="LibriTTS, Anger reference" src="sample/reference_variation/references/libritts/angry.wav?v=98a3d41f39c0">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>Had He done so, all would have been killed on the morrow.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); LibriTTS; target Sad; reference Anger" src="sample/reference_variation/paraemo/libritts/sad_strong/angry.wav?v=b47aab69b0de">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; LibriTTS; target Sad; reference Anger" src="sample/reference_variation/cosyvoice2/libritts/sad_strong/angry.wav?v=b2b03d5715cc">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; LibriTTS; target Sad; reference Anger" src="sample/reference_variation/cosyvoice3/libritts/sad_strong/angry.wav?v=67136a4c0047">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; LibriTTS; target Sad; reference Anger" src="sample/reference_variation/emovoice/libritts/sad_strong/angry.wav?v=97b4bce0b575">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; LibriTTS; target Sad; reference Anger" src="sample/reference_variation/index-tts2/libritts/sad_strong/angry.wav?v=332b26646eee">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Fear</span>
+<audio controls preload="none" aria-label="LibriTTS, Fear reference" src="sample/reference_variation/references/libritts/fearful.wav?v=6ad9fb3835e3">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>Brick was scarce, and in a few instances the men used the stone slabs from a graveyard close at hand.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); LibriTTS; target Sad; reference Fear" src="sample/reference_variation/paraemo/libritts/sad_strong/fearful.wav?v=98edd3bdbec2">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; LibriTTS; target Sad; reference Fear" src="sample/reference_variation/cosyvoice2/libritts/sad_strong/fearful.wav?v=445556075e73">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; LibriTTS; target Sad; reference Fear" src="sample/reference_variation/cosyvoice3/libritts/sad_strong/fearful.wav?v=3f2b0bad0891">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; LibriTTS; target Sad; reference Fear" src="sample/reference_variation/emovoice/libritts/sad_strong/fearful.wav?v=aa7f531204d0">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; LibriTTS; target Sad; reference Fear" src="sample/reference_variation/index-tts2/libritts/sad_strong/fearful.wav?v=52ea18f0a4aa">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Disgust</span>
+<audio controls preload="none" aria-label="LibriTTS, Disgust reference" src="sample/reference_variation/references/libritts/disgusted.wav?v=4ff9ddc60e34">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>It was the storming of Fort Robinett.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); LibriTTS; target Sad; reference Disgust" src="sample/reference_variation/paraemo/libritts/sad_strong/disgusted.wav?v=ff599961285c">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; LibriTTS; target Sad; reference Disgust" src="sample/reference_variation/cosyvoice2/libritts/sad_strong/disgusted.wav?v=6499b7cabd7c">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; LibriTTS; target Sad; reference Disgust" src="sample/reference_variation/cosyvoice3/libritts/sad_strong/disgusted.wav?v=464d9fd80d1c">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; LibriTTS; target Sad; reference Disgust" src="sample/reference_variation/emovoice/libritts/sad_strong/disgusted.wav?v=436c57fe4949">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; LibriTTS; target Sad; reference Disgust" src="sample/reference_variation/index-tts2/libritts/sad_strong/disgusted.wav?v=bc539c90cf1b">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Surprise</span>
+<audio controls preload="none" aria-label="LibriTTS, Surprise reference" src="sample/reference_variation/references/libritts/surprised.wav?v=10c49db4a29e">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>Let me enter, I pray you, to pass the night under your roof.&quot;</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); LibriTTS; target Sad; reference Surprise" src="sample/reference_variation/paraemo/libritts/sad_strong/surprised.wav?v=8aa34a174423">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; LibriTTS; target Sad; reference Surprise" src="sample/reference_variation/cosyvoice2/libritts/sad_strong/surprised.wav?v=67fbf73a06f7">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; LibriTTS; target Sad; reference Surprise" src="sample/reference_variation/cosyvoice3/libritts/sad_strong/surprised.wav?v=03629a4f0fee">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; LibriTTS; target Sad; reference Surprise" src="sample/reference_variation/emovoice/libritts/sad_strong/surprised.wav?v=d78303df2b95">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; LibriTTS; target Sad; reference Surprise" src="sample/reference_variation/index-tts2/libritts/sad_strong/surprised.wav?v=7a73e1fd14ab">Your browser does not support audio playback.</audio></td>
+</tr>
+</tbody></table></div></details>
+<details class="rv-target">
+<summary>Target emotion: Happy</summary>
+<p class="rv-target-text"><strong>Target text:</strong> This is the happiest day of my life! I could jump for joy!</p>
+<div class="rv-table-wrap" tabindex="0" role="region" aria-label="LibriTTS; target Happy; audio comparison">
+<table class="rv-table">
+<thead><tr><th scope="col">Reference emotion &amp; audio</th>
+<th scope="col" class="rv-proposed">Proposed (ParaEmo)</th>
+<th scope="col">CosyVoice2</th>
+<th scope="col">CosyVoice3</th>
+<th scope="col">EmoVoice</th>
+<th scope="col">Index-TTS2</th>
+</tr></thead><tbody>
+<tr><th scope="row"><span class="rv-ref-emotion">Neutral</span>
+<audio controls preload="none" aria-label="LibriTTS, Neutral reference" src="sample/reference_variation/references/libritts/neutral.wav?v=f04ab631aca5">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>Every house in town was full of our wounded and our dead lay everywhere.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); LibriTTS; target Happy; reference Neutral" src="sample/reference_variation/paraemo/libritts/happy_strong/neutral.wav?v=ceb1c5a85564">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; LibriTTS; target Happy; reference Neutral" src="sample/reference_variation/cosyvoice2/libritts/happy_strong/neutral.wav?v=ce3432ccbd97">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; LibriTTS; target Happy; reference Neutral" src="sample/reference_variation/cosyvoice3/libritts/happy_strong/neutral.wav?v=242863ed428e">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; LibriTTS; target Happy; reference Neutral" src="sample/reference_variation/emovoice/libritts/happy_strong/neutral.wav?v=a206bde9b0c6">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; LibriTTS; target Happy; reference Neutral" src="sample/reference_variation/index-tts2/libritts/happy_strong/neutral.wav?v=6084a7445611">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Happy</span>
+<audio controls preload="none" aria-label="LibriTTS, Happy reference" src="sample/reference_variation/references/libritts/happy.wav?v=489aa3977259">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>All the night we lay there under the brightest moonlight I ever saw.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); LibriTTS; target Happy; reference Happy" src="sample/reference_variation/paraemo/libritts/happy_strong/happy.wav?v=873dcf82d5cb">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; LibriTTS; target Happy; reference Happy" src="sample/reference_variation/cosyvoice2/libritts/happy_strong/happy.wav?v=c9943ed3067c">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; LibriTTS; target Happy; reference Happy" src="sample/reference_variation/cosyvoice3/libritts/happy_strong/happy.wav?v=894826c3b3ea">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; LibriTTS; target Happy; reference Happy" src="sample/reference_variation/emovoice/libritts/happy_strong/happy.wav?v=d3d256d0e978">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; LibriTTS; target Happy; reference Happy" src="sample/reference_variation/index-tts2/libritts/happy_strong/happy.wav?v=77c7425c43fe">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Sad</span>
+<audio controls preload="none" aria-label="LibriTTS, Sad reference" src="sample/reference_variation/references/libritts/sad.wav?v=6622eef175b0">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>&quot;Dear good God, help us now!&quot; she prayed.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); LibriTTS; target Happy; reference Sad" src="sample/reference_variation/paraemo/libritts/happy_strong/sad.wav?v=227b7518b91f">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; LibriTTS; target Happy; reference Sad" src="sample/reference_variation/cosyvoice2/libritts/happy_strong/sad.wav?v=f298c368d5ee">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; LibriTTS; target Happy; reference Sad" src="sample/reference_variation/cosyvoice3/libritts/happy_strong/sad.wav?v=318493c88c3b">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; LibriTTS; target Happy; reference Sad" src="sample/reference_variation/emovoice/libritts/happy_strong/sad.wav?v=b1dd81a04040">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; LibriTTS; target Happy; reference Sad" src="sample/reference_variation/index-tts2/libritts/happy_strong/sad.wav?v=a6e8803272ef">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Anger</span>
+<audio controls preload="none" aria-label="LibriTTS, Anger reference" src="sample/reference_variation/references/libritts/angry.wav?v=98a3d41f39c0">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>Had He done so, all would have been killed on the morrow.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); LibriTTS; target Happy; reference Anger" src="sample/reference_variation/paraemo/libritts/happy_strong/angry.wav?v=f02bdb9f1b91">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; LibriTTS; target Happy; reference Anger" src="sample/reference_variation/cosyvoice2/libritts/happy_strong/angry.wav?v=49708a331fb8">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; LibriTTS; target Happy; reference Anger" src="sample/reference_variation/cosyvoice3/libritts/happy_strong/angry.wav?v=e37c1de2c7a7">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; LibriTTS; target Happy; reference Anger" src="sample/reference_variation/emovoice/libritts/happy_strong/angry.wav?v=82df2b6da5fa">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; LibriTTS; target Happy; reference Anger" src="sample/reference_variation/index-tts2/libritts/happy_strong/angry.wav?v=c6e49fe8bd37">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Fear</span>
+<audio controls preload="none" aria-label="LibriTTS, Fear reference" src="sample/reference_variation/references/libritts/fearful.wav?v=6ad9fb3835e3">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>Brick was scarce, and in a few instances the men used the stone slabs from a graveyard close at hand.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); LibriTTS; target Happy; reference Fear" src="sample/reference_variation/paraemo/libritts/happy_strong/fearful.wav?v=7c2d02408cf5">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; LibriTTS; target Happy; reference Fear" src="sample/reference_variation/cosyvoice2/libritts/happy_strong/fearful.wav?v=604ee3bc829c">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; LibriTTS; target Happy; reference Fear" src="sample/reference_variation/cosyvoice3/libritts/happy_strong/fearful.wav?v=57166154cea1">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; LibriTTS; target Happy; reference Fear" src="sample/reference_variation/emovoice/libritts/happy_strong/fearful.wav?v=d715f14005ad">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; LibriTTS; target Happy; reference Fear" src="sample/reference_variation/index-tts2/libritts/happy_strong/fearful.wav?v=bf00284deb91">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Disgust</span>
+<audio controls preload="none" aria-label="LibriTTS, Disgust reference" src="sample/reference_variation/references/libritts/disgusted.wav?v=4ff9ddc60e34">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>It was the storming of Fort Robinett.</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); LibriTTS; target Happy; reference Disgust" src="sample/reference_variation/paraemo/libritts/happy_strong/disgusted.wav?v=cb371ef388f1">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; LibriTTS; target Happy; reference Disgust" src="sample/reference_variation/cosyvoice2/libritts/happy_strong/disgusted.wav?v=9466189728d0">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; LibriTTS; target Happy; reference Disgust" src="sample/reference_variation/cosyvoice3/libritts/happy_strong/disgusted.wav?v=d8aaffebfdec">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; LibriTTS; target Happy; reference Disgust" src="sample/reference_variation/emovoice/libritts/happy_strong/disgusted.wav?v=ff0dcfa6ffde">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; LibriTTS; target Happy; reference Disgust" src="sample/reference_variation/index-tts2/libritts/happy_strong/disgusted.wav?v=bdf458ff33ca">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row"><span class="rv-ref-emotion">Surprise</span>
+<audio controls preload="none" aria-label="LibriTTS, Surprise reference" src="sample/reference_variation/references/libritts/surprised.wav?v=10c49db4a29e">Your browser does not support audio playback.</audio>
+<details class="rv-transcript"><summary>Reference text</summary><p>Let me enter, I pray you, to pass the night under your roof.&quot;</p></details></th>
+<td class="rv-proposed"><audio controls preload="none" aria-label="Proposed (ParaEmo); LibriTTS; target Happy; reference Surprise" src="sample/reference_variation/paraemo/libritts/happy_strong/surprised.wav?v=ab7a843b0bdf">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice2; LibriTTS; target Happy; reference Surprise" src="sample/reference_variation/cosyvoice2/libritts/happy_strong/surprised.wav?v=63a35abd090d">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="CosyVoice3; LibriTTS; target Happy; reference Surprise" src="sample/reference_variation/cosyvoice3/libritts/happy_strong/surprised.wav?v=68e483d6bfe0">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="EmoVoice; LibriTTS; target Happy; reference Surprise" src="sample/reference_variation/emovoice/libritts/happy_strong/surprised.wav?v=89e42a2cf6b9">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" aria-label="Index-TTS2; LibriTTS; target Happy; reference Surprise" src="sample/reference_variation/index-tts2/libritts/happy_strong/surprised.wav?v=d2b417fdff6d">Your browser does not support audio playback.</audio></td>
+</tr>
+</tbody></table></div></details>
+</div>
+</section>
+<script src="reference-variation.js" defer></script>
+<!-- END REFERENCE EMOTION VARIATION -->
+<!-- BEGIN TEXT EMOTION INTENSITY -->
+<section id="emotion-intensity" class="intensity-demo">
+<h3>Text-Driven Emotional Intensity</h3>
+<p>We investigate whether synthesized speech reflects the emotional intensity conveyed by the target text.</p>
+<h4>Experimental Setup</h4>
+<ul>
+  <li><strong>Speaker and Reference Speech:</strong> All samples use the same neutral reference utterance from a single speaker.</li>
+  <li><strong>Emotion Categories:</strong> Anger, Sad, and Happy.</li>
+  <li><strong>Target Texts:</strong> Each pair contains one text expressing mild emotion and another expressing strong emotion.</li>
+</ul>
+<p>Within each pair, we keep the speaker, reference speech, and emotion category fixed. We vary the target text to test whether each system expresses the emotion more strongly when the wording conveys greater intensity.</p>
+<p class="ei-help">For instruction-based baselines, we use the same emotion label for both intensity levels.</p>
+<div class="ei-reference"><h4>Reference Speech</h4>
+<audio controls preload="none" src="sample/text_intensity/reference/neutral.wav?v=ace13c5c5fa2" aria-label="Reference Speech">Your browser does not support audio playback.</audio>
+<details><summary>Reference text</summary>
+<p>It was Thursday, not Friday, just another small adjustment to keep track of the days.</p></details></div>
+<nav class="ei-nav" aria-label="Emotional intensity groups"><a href="#intensity-angry">Anger</a><a href="#intensity-sad">Sad</a><a href="#intensity-happy">Happy</a></nav>
+<div class="ei-group" id="intensity-angry">
+<h4>Anger</h4>
+<div class="ei-table-wrap" tabindex="0" role="region" aria-label="Anger, mild and strong target texts, five systems">
+<table class="ei-table">
+<caption>Anger · Same neutral reference</caption>
+<thead><tr><th scope="col">Intensity &amp; target text</th>
+<th scope="col" class="ei-proposed">Proposed (ParaEmo)</th>
+<th scope="col">CosyVoice2</th>
+<th scope="col">CosyVoice3</th>
+<th scope="col">EmoVoice</th>
+<th scope="col">Index-TTS2</th>
+</tr></thead><tbody>
+<tr><th scope="row" class="ei-text"><span class="ei-level">Mild</span>
+<p lang="en">I thought we agreed on this. It&#x27;s a little frustrating to go over it again.</p></th>
+<td class="ei-proposed"><audio controls preload="none" src="sample/text_intensity/paraemo/angry_mild.wav?v=274300885c85" aria-label="Proposed (ParaEmo), Anger, mild text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/cosyvoice2/angry_mild.wav?v=5c516123c7e1" aria-label="CosyVoice2, Anger, mild text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/cosyvoice3/angry_mild.wav?v=f1c24b294c44" aria-label="CosyVoice3, Anger, mild text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/emovoice/angry_mild.wav?v=861af181b1b3" aria-label="EmoVoice, Anger, mild text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/index-tts2/angry_mild.wav?v=11a991561498" aria-label="Index-TTS2, Anger, mild text">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row" class="ei-text"><span class="ei-level">Strong</span>
+<p lang="en">You lied to my face! I trusted you, and you betrayed me! How dare you!</p></th>
+<td class="ei-proposed"><audio controls preload="none" src="sample/text_intensity/paraemo/angry_strong.wav?v=6aff294d5657" aria-label="Proposed (ParaEmo), Anger, strong text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/cosyvoice2/angry_strong.wav?v=1ac5748d7075" aria-label="CosyVoice2, Anger, strong text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/cosyvoice3/angry_strong.wav?v=6643721e8cd3" aria-label="CosyVoice3, Anger, strong text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/emovoice/angry_strong.wav?v=41901e22c66a" aria-label="EmoVoice, Anger, strong text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/index-tts2/angry_strong.wav?v=a6f8090f0ea5" aria-label="Index-TTS2, Anger, strong text">Your browser does not support audio playback.</audio></td>
+</tr>
+</tbody></table></div></div>
+<div class="ei-group" id="intensity-sad">
+<h4>Sad</h4>
+<div class="ei-table-wrap" tabindex="0" role="region" aria-label="Sad, mild and strong target texts, five systems">
+<table class="ei-table">
+<caption>Sad · Same neutral reference</caption>
+<thead><tr><th scope="col">Intensity &amp; target text</th>
+<th scope="col" class="ei-proposed">Proposed (ParaEmo)</th>
+<th scope="col">CosyVoice2</th>
+<th scope="col">CosyVoice3</th>
+<th scope="col">EmoVoice</th>
+<th scope="col">Index-TTS2</th>
+</tr></thead><tbody>
+<tr><th scope="row" class="ei-text"><span class="ei-level">Mild</span>
+<p lang="en">I thought you might stay for dinner. Maybe another time.</p></th>
+<td class="ei-proposed"><audio controls preload="none" src="sample/text_intensity/paraemo/sad_mild.wav?v=6ad42f3b7a3b" aria-label="Proposed (ParaEmo), Sad, mild text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/cosyvoice2/sad_mild.wav?v=5f219ca00e03" aria-label="CosyVoice2, Sad, mild text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/cosyvoice3/sad_mild.wav?v=41c0c34e4ede" aria-label="CosyVoice3, Sad, mild text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/emovoice/sad_mild.wav?v=61383c2c6d8f" aria-label="EmoVoice, Sad, mild text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/index-tts2/sad_mild.wav?v=f4c5ba6a07fe" aria-label="Index-TTS2, Sad, mild text">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row" class="ei-text"><span class="ei-level">Strong</span>
+<p lang="en">I&#x27;m so sad without you. I can&#x27;t bear the thought of never hearing your voice again.</p></th>
+<td class="ei-proposed"><audio controls preload="none" src="sample/text_intensity/paraemo/sad_strong.wav?v=ae9cd217d452" aria-label="Proposed (ParaEmo), Sad, strong text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/cosyvoice2/sad_strong.wav?v=4ec110f479cf" aria-label="CosyVoice2, Sad, strong text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/cosyvoice3/sad_strong.wav?v=8534b207fa44" aria-label="CosyVoice3, Sad, strong text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/emovoice/sad_strong.wav?v=e77e78dbbd24" aria-label="EmoVoice, Sad, strong text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/index-tts2/sad_strong.wav?v=9cfb4bc931b2" aria-label="Index-TTS2, Sad, strong text">Your browser does not support audio playback.</audio></td>
+</tr>
+</tbody></table></div></div>
+<div class="ei-group" id="intensity-happy">
+<h4>Happy</h4>
+<div class="ei-table-wrap" tabindex="0" role="region" aria-label="Happy, mild and strong target texts, five systems">
+<table class="ei-table">
+<caption>Happy · Same neutral reference</caption>
+<thead><tr><th scope="col">Intensity &amp; target text</th>
+<th scope="col" class="ei-proposed">Proposed (ParaEmo)</th>
+<th scope="col">CosyVoice2</th>
+<th scope="col">CosyVoice3</th>
+<th scope="col">EmoVoice</th>
+<th scope="col">Index-TTS2</th>
+</tr></thead><tbody>
+<tr><th scope="row" class="ei-text"><span class="ei-level">Mild</span>
+<p lang="en">You saved me a seat. That&#x27;s nice of you.</p></th>
+<td class="ei-proposed"><audio controls preload="none" src="sample/text_intensity/paraemo/happy_mild.wav?v=e9f4154421bb" aria-label="Proposed (ParaEmo), Happy, mild text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/cosyvoice2/happy_mild.wav?v=e15fa7c3e8e7" aria-label="CosyVoice2, Happy, mild text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/cosyvoice3/happy_mild.wav?v=6316091a41b4" aria-label="CosyVoice3, Happy, mild text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/emovoice/happy_mild.wav?v=d43f19492743" aria-label="EmoVoice, Happy, mild text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/index-tts2/happy_mild.wav?v=e0356e85600f" aria-label="Index-TTS2, Happy, mild text">Your browser does not support audio playback.</audio></td>
+</tr>
+<tr><th scope="row" class="ei-text"><span class="ei-level">Strong</span>
+<p lang="en">This is the happiest day of my life! I could jump for joy!</p></th>
+<td class="ei-proposed"><audio controls preload="none" src="sample/text_intensity/paraemo/happy_strong.wav?v=7c51e9c43101" aria-label="Proposed (ParaEmo), Happy, strong text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/cosyvoice2/happy_strong.wav?v=63d80563e969" aria-label="CosyVoice2, Happy, strong text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/cosyvoice3/happy_strong.wav?v=b7c7633674bd" aria-label="CosyVoice3, Happy, strong text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/emovoice/happy_strong.wav?v=25f1518dc59c" aria-label="EmoVoice, Happy, strong text">Your browser does not support audio playback.</audio></td>
+<td><audio controls preload="none" src="sample/text_intensity/index-tts2/happy_strong.wav?v=af8de12d6cc2" aria-label="Index-TTS2, Happy, strong text">Your browser does not support audio playback.</audio></td>
+</tr>
+</tbody></table></div></div>
+</section>
+<!-- END TEXT EMOTION INTENSITY -->
 
 <a name="3"><h2>Ablation Study</h2></a>
 <p>
@@ -235,79 +655,74 @@
   (3) w/o switch: discard the switching mechanism, <br>
 </p>
 
-<h3>Sample 1</h3>
-<p>Text: Your room smells like a wet dog! How can you stand it? </b></p>
-<table>
-  <thead>
-    <tr>
-      <th style="text-align: center"><strong>Groundtruth</strong></th>
-      <th style="text-align: center"><strong>Proposed</strong></th>
-      <th style="text-align: center"><strong>w/o generative</strong></th>
-      <th style="text-align: center"><strong>w/o selective</strong></th>
-      <th style="text-align: center"><strong>w/o switch</strong></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="text-align: left"><audio src="sample/true/disgusted.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/disgusted/paraemo.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/disgusted/choose.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/disgusted/generate.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/disgusted/noswitch.wav" controls="" preload=""></audio></td>
-  </tbody>
-</table>
-<br>
-<br>
-<h3>Sample 2</h3>
-<p>Text: Dark shadows flickered, making ordinary objects hideous. </b></p>
-<table>
-  <thead>
-    <tr>
-      <th style="text-align: center"><strong>Groundtruth</strong></th>
-      <th style="text-align: center"><strong>Proposed</strong></th>
-      <th style="text-align: center"><strong>w/o generative</strong></th>
-      <th style="text-align: center"><strong>w/o selective</strong></th>
-      <th style="text-align: center"><strong>w/o switch</strong></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="text-align: left"><audio src="sample/true/fearful.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/fearful/paraemo.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/fearful/choose.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/fearful/generate.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/fearful/noswitch.wav" controls="" preload=""></audio></td>
-  </tbody>
-</table>
-<br>
-<br>
-
-<h3>Sample 3</h3>
-<p>Text: Wait, you're telling me the keys were in your pocket the whole time! </b></p>
-<table>
-  <thead>
-    <tr>
-      <th style="text-align: center"><strong>Groundtruth</strong></th>
-      <th style="text-align: center"><strong>Proposed</strong></th>
-      <th style="text-align: center"><strong>w/o generative</strong></th>
-      <th style="text-align: center"><strong>w/o selective</strong></th>
-      <th style="text-align: center"><strong>w/o switch</strong></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="text-align: left"><audio src="sample/true/surprised.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/surprised/paraemo.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/surprised/choose.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/surprised/generate.wav" controls="" preload=""></audio></td>
-      <td style="text-align: left"><audio src="sample/surprised/noswitch.wav" controls="" preload=""></audio></td>
-  </tbody>
-</table>
-<br>
-<br>
-      <footer class="site-footer">
-        <span class="site-footer-credits">This page was generated by <a href="https://pages.github.com/">GitHub Pages</a>.</span>
-      </footer>
+<div id="ablation-samples" class="reference-variation">
+  <div class="rv-target">
+    <h3>Sample 1</h3>
+    <p class="rv-target-text"><strong>Text:</strong> Your room smells like a wet dog! How can you stand it?</p>
+    <div class="rv-table-wrap" tabindex="0" role="region" aria-label="Ablation Study, Sample 1">
+      <table class="rv-table">
+        <thead><tr>
+          <th scope="col">Groundtruth</th>
+          <th scope="col" class="rv-proposed">Proposed</th>
+          <th scope="col">w/o generative</th>
+          <th scope="col">w/o selective</th>
+          <th scope="col">w/o switch</th>
+        </tr></thead>
+        <tbody><tr>
+          <td><audio controls preload="none" aria-label="Sample 1, Groundtruth" src="sample/zero_shot/ground_truth/disgusted.wav"></audio></td>
+          <td class="rv-proposed"><audio controls preload="none" aria-label="Sample 1, Proposed" src="sample/zero_shot/paraemo/disgusted.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 1, w/o generative" src="sample/ablation/without_generative/disgusted.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 1, w/o selective" src="sample/ablation/without_selective/disgusted.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 1, w/o switch" src="sample/ablation/without_switch/disgusted.wav"></audio></td>
+        </tr></tbody>
+      </table>
+    </div>
+  </div>
+  <div class="rv-target">
+    <h3>Sample 2</h3>
+    <p class="rv-target-text"><strong>Text:</strong> Dark shadows flickered, making ordinary objects hideous.</p>
+    <div class="rv-table-wrap" tabindex="0" role="region" aria-label="Ablation Study, Sample 2">
+      <table class="rv-table">
+        <thead><tr>
+          <th scope="col">Groundtruth</th>
+          <th scope="col" class="rv-proposed">Proposed</th>
+          <th scope="col">w/o generative</th>
+          <th scope="col">w/o selective</th>
+          <th scope="col">w/o switch</th>
+        </tr></thead>
+        <tbody><tr>
+          <td><audio controls preload="none" aria-label="Sample 2, Groundtruth" src="sample/zero_shot/ground_truth/fearful.wav"></audio></td>
+          <td class="rv-proposed"><audio controls preload="none" aria-label="Sample 2, Proposed" src="sample/zero_shot/paraemo/fearful.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 2, w/o generative" src="sample/ablation/without_generative/fearful.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 2, w/o selective" src="sample/ablation/without_selective/fearful.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 2, w/o switch" src="sample/ablation/without_switch/fearful.wav"></audio></td>
+        </tr></tbody>
+      </table>
+    </div>
+  </div>
+  <div class="rv-target">
+    <h3>Sample 3</h3>
+    <p class="rv-target-text"><strong>Text:</strong> Wait, you're telling me the keys were in your pocket the whole time!</p>
+    <div class="rv-table-wrap" tabindex="0" role="region" aria-label="Ablation Study, Sample 3">
+      <table class="rv-table">
+        <thead><tr>
+          <th scope="col">Groundtruth</th>
+          <th scope="col" class="rv-proposed">Proposed</th>
+          <th scope="col">w/o generative</th>
+          <th scope="col">w/o selective</th>
+          <th scope="col">w/o switch</th>
+        </tr></thead>
+        <tbody><tr>
+          <td><audio controls preload="none" aria-label="Sample 3, Groundtruth" src="sample/zero_shot/ground_truth/surprised.wav"></audio></td>
+          <td class="rv-proposed"><audio controls preload="none" aria-label="Sample 3, Proposed" src="sample/zero_shot/paraemo/surprised.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 3, w/o generative" src="sample/ablation/without_generative/surprised.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 3, w/o selective" src="sample/ablation/without_selective/surprised.wav"></audio></td>
+          <td><audio controls preload="none" aria-label="Sample 3, w/o switch" src="sample/ablation/without_switch/surprised.wav"></audio></td>
+        </tr></tbody>
+      </table>
+    </div>
+  </div>
+</div>
     </section>
 
-</body><grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration></html>
+</body></html>
